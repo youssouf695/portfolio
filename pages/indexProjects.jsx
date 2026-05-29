@@ -18,7 +18,7 @@ export default function IndexProjects() {
     },
     {
       title: "VoteNow",
-      description: "Une plate de vote en ligne pour des élections transparentes et sécurisées.",
+      description: "Une plateforme de vote en ligne pour des élections transparentes et sécurisées.",
       image: "/images/vote/image.png",
       demoLink: "https://votenow.cm",
       codeLink: "https://github.com/youssouf695/votnow",
