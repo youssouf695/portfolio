@@ -24,11 +24,19 @@ export default function Projects() {
 
   const projects = [
     {
-      title: "Site de vente de moutons",
-      description: "Plateforme de vente avec contact WhatsApp direct.",
-      image: "/images/ferme/image.png",
-      demoLink: "https://la-ferme-rust.vercel.app/",
-      codeLink: "https://github.com/youssouf695/la-ferme",
+      title: "Vexora",
+      description: "Manage your events effortlessly.Vexora is the all-in-one platform to organize, track and validate your guests. From QR Code check-in to real-time statistics..",
+      image: "/images/vexora/vexora.png",
+      demoLink: "https://vexora.cm",
+      codeLink: "https://github.com/youssouf695/vexora",
+      category: "Web",
+    },
+    {
+      title: "VoteNow",
+      description: "Une plate de vote en ligne pour des élections transparentes et sécurisées.",
+      image: "/images/vote/image.png",
+      demoLink: "https://votenow.cm",
+      codeLink: "https://github.com/youssouf695/votnow",
       category: "Web",
     },
     {
@@ -57,6 +65,14 @@ export default function Projects() {
       description: "Assistant IA pour recherche et synthèse documentaire.",
       image: "/images/ia/ia1.png",
       category: "IA",
+    },
+    {
+      title: "Site de vente de moutons",
+      description: "Plateforme de vente avec contact WhatsApp direct.",
+      image: "/images/ferme/image.png",
+      demoLink: "https://la-ferme-rust.vercel.app/",
+      codeLink: "https://github.com/youssouf695/la-ferme",
+      category: "Web",
     },
     {
       title: "IUT Document Stage",
