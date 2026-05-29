@@ -9,21 +9,19 @@ export default function IndexProjects() {
 
   const projects = [
     {
-      title: "Site de vente de moutons",
-      description:
-        "Un site vitrine avec contact WhatsApp intégré pour faciliter la vente directe.",
-      image: "/images/ferme/image.png",
-      demoLink: "https://la-ferme-rust.vercel.app/",
-      codeLink: "https://github.com/youssouf695/la-ferme",
+      title: "Vexora",
+      description: "Manage your events effortlessly.Vexora is the all-in-one platform to organize, track and validate your guests. From QR Code check-in to real-time statistics..",
+      image: "/images/vexora/vexora.png",
+      demoLink: "https://vexora.cm",
+      codeLink: "https://github.com/youssouf695/vexora",
       category: "Web",
     },
     {
-      title: "FS Schedule",
-      description:
-        "Système de gestion des emplois de temps pour la FS de Ngaoundéré.",
-      image: "/images/fs/fs1.png",
-      codeLink:
-        "https://github.com/RuthDinDev/Gestion_Emploi_Du_Temps",
+      title: "VoteNow",
+      description: "Une plate de vote en ligne pour des élections transparentes et sécurisées.",
+      image: "/images/vote/image.png",
+      demoLink: "https://votenow.cm",
+      codeLink: "https://github.com/youssouf695/votnow",
       category: "Web",
     },
     {
