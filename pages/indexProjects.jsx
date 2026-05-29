@@ -13,7 +13,7 @@ export default function IndexProjects() {
       description: "Manage your events effortlessly.Vexora is the all-in-one platform to organize, track and validate your guests. From QR Code check-in to real-time statistics..",
       image: "/images/vexora/vexora.png",
       demoLink: "https://vexora.cm",
-      codeLink: "https://github.com/youssouf695/vexora",
+      // codeLink: "https://github.com/youssouf695/vexora",
       category: "Web",
     },
     {
@@ -21,7 +21,7 @@ export default function IndexProjects() {
       description: "Une plateforme de vote en ligne pour des élections transparentes et sécurisées.",
       image: "/images/vote/image.png",
       demoLink: "https://votenow.cm",
-      codeLink: "https://github.com/youssouf695/votnow",
+      // codeLink: "https://github.com/youssouf695/votnow",
       category: "Web",
     },
     {
