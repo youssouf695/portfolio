@@ -17,13 +17,27 @@ import {
 export default function Home() {
   return (
     <>
-      <Head>
-        <title>Njupuen Youssoufa | Full-Stack Developer</title>
-        <meta
-          name="description"
-          content="Portfolio moderne et high-tech de Njupuen Youssoufa."
-        />
-      </Head>
+    <Head>
+      <title>Njupuen Youssoufa | Full-Stack Developer</title>
+      <meta name="description" content="Portfolio moderne et high-tech de Njupuen Youssoufa." />
+
+      {/* Open Graph pour WhatsApp / Facebook */}
+      <meta property="og:type" content="website" />
+      <meta property="og:url" content="https://njupuen.vercel.app/" />
+      <meta property="og:title" content="Njupuen Youssoufa | Full-Stack Developer" />
+      <meta property="og:description" content="Portfolio moderne et high-tech de Njupuen Youssoufa." />
+      
+      {/* Chemin exact vers votre image */}
+      <meta property="og:image" content="https://njupuen.vercel.app/images/avatar_profil.png" />
+      <meta property="og:image:secure_url" content="https://njupuen.vercel.app/images/avatar_profil.png" />
+      <meta property="og:image:type" content="image/png" />
+      <meta property="og:image:width" content="400" />
+      <meta property="og:image:height" content="400" />
+
+      {/* Twitter */}
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:image" content="https://njupuen.vercel.app/images/avatar_profil.png" />
+    </Head>
 
       <main className="relative min-h-screen bg-[#050508] text-white overflow-hidden">
 
