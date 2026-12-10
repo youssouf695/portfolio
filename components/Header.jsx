@@ -54,7 +54,7 @@ export default function Header() {
           })}
 
           <a
-            href="/cv_NjupuenYoussoufa.pdf"
+            href="/CV_NJUPUEN_ Fr.pdf"
             download
             className="px-4 py-1.5 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-400 text-sm font-medium hover:scale-105 transition"
           >
