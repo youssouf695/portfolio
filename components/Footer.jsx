@@ -92,7 +92,7 @@ export default function Footer() {
 
           {/* CTA */}
           <a
-            href="/cv_NjupuenYoussoufa.pdf"
+            href="/CV_NJUPUEN_ Fr.pdf"
             download
             className="flex items-center gap-2 text-sm text-gray-400 hover:text-blue-400 transition"
           >
