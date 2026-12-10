@@ -87,7 +87,7 @@ export default function Header() {
           ))}
 
           <a
-            href="/cv_NjupuenYoussoufa.pdf"
+            href="/CV_NJUPUEN_ Fr.pdf"
             download
             className="block text-center mt-3 px-4 py-2 rounded-lg bg-blue-500 text-white"
           >
