@@ -82,7 +82,7 @@ export default function Home() {
 
               {/* BTN PRIMARY */}
               <a
-                href="/cv_NjupuenYoussoufa.pdf"
+                href="/CV_NJUPUEN_ Fr.pdf"
                 download
                 className="group relative px-6 py-3 rounded-xl bg-gradient-to-r from-blue-500 to-cyan-400 font-medium flex items-center gap-2 justify-center hover:scale-105 transition-all duration-300 shadow-lg shadow-blue-500/20"
               >
